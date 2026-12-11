@@ -1,0 +1,11 @@
+# Secrets and local settings (config.json holds your Hugging Face token)
+config.json
+
+# Installed packages and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime files
+*.log
+.models_ready

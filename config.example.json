@@ -1,0 +1,12 @@
+{
+  "meetings_folder": "~/Documents/Meetings",
+  "chunk_minutes": 15,
+  "input_device": null,
+  "sample_rate": null,
+
+  "hf_token": "",
+  "whisper_model": "large-v3-turbo",
+  "language": "en",
+  "batch_size": null,
+  "default_max_speakers": null
+}
